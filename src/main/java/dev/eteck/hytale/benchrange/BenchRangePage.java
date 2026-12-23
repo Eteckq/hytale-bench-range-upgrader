@@ -49,6 +49,7 @@ public class BenchRangePage extends InteractiveCustomUIPage<BenchRangePage.PageD
     @Override
     public void build(Ref<EntityStore> ref, UICommandBuilder ui, UIEventBuilder events, Store<EntityStore> store) {
         ui.append("Pages/BenchRangePage.ui");
+        ui.set("#UpgradeButton.Text", text("upgrade"));
         events.addEventBinding(CustomUIEventBindingType.Activating, "#PreviewButton", EventData.of("Action", PREVIEW));
         events.addEventBinding(CustomUIEventBindingType.Activating, "#UpgradeButton", EventData.of("Action", UPGRADE));
         if (!target.ref().isValid()) {
