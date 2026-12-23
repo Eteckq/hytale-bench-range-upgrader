@@ -45,6 +45,10 @@ public class BenchRangePlugin extends JavaPlugin {
     protected void setup() {
         componentType = getChunkStoreRegistry()
             .registerComponent(BenchRangeComponent.class, "BenchRange", BenchRangeComponent.CODEC);
+        ChestLockIndexSystem chestLockIndex = new ChestLockIndexSystem(getChunkStoreRegistry()
+            .registerComponent(ChestLockComponent.class, "BenchChestLock", ChestLockComponent.CODEC));
+        getChunkStoreRegistry().registerSystem(chestLockIndex);
+        getEntityStoreRegistry().registerSystem(new ChestLockToggleSystem(chestLockIndex));
         config.save();
         BenchBlock.setOpenGate(this::onBenchOpen);
     }

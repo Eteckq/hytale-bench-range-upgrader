@@ -3,3 +3,5 @@ current = 当前：{horizontal} 格（高度：{vertical}）
 next = 下一级：{horizontal} 格（高度：{vertical}）
 maxed = 已达到最大范围
 upgrade = 升级
+chestLocked = 箱子已锁定：工作台不会使用其中的物品
+chestUnlocked = 箱子已解锁：工作台可以使用其中的物品

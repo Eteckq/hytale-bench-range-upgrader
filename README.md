@@ -2,7 +2,7 @@
 
 # Bench Range Upgrader
 
-Hytale server plugin to upgrade and preview the range at which crafting benches use items from nearby chests.
+Hytale server plugin to upgrade and preview the range at which crafting benches use items from nearby chests, and to lock the chests they must not use.
 
 ## Usage
 
@@ -18,7 +18,11 @@ Crouch + interact with a crafting bench to open the range page:
 | 2 | 22 | 14 | 2 | 10 |
 | 3 | 27 | 19 | 3 | 15 |
 
-The unmodified game uses 14 × 6 at all times. Furnaces and other processing benches are not affected.
+The unmodified game uses 14 × 6 at all times. The range of furnaces and other processing benches is not affected.
+
+### Locking chests
+
+Crouch + interact with a chest to lock or unlock it. A notification shows the new state. No bench, furnaces included, takes items from a locked chest. Players can still open it.
 
 ## Configuration
 

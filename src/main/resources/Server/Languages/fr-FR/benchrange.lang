@@ -3,3 +3,5 @@ current = Actuelle : {horizontal} blocs (hauteur : {vertical})
 next = Prochain palier : {horizontal} blocs (hauteur : {vertical})
 maxed = Portée maximale atteinte
 upgrade = Améliorer
+chestLocked = Coffre verrouillé : les établis ne l'utiliseront pas
+chestUnlocked = Coffre déverrouillé : les établis peuvent l'utiliser

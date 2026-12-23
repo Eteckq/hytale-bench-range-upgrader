@@ -3,3 +3,5 @@ current = Atual: {horizontal} blocos (altura: {vertical})
 next = Próximo nível: {horizontal} blocos (altura: {vertical})
 maxed = Alcance máximo atingido
 upgrade = Melhorar
+chestLocked = Baú trancado: as bancadas não vão usá-lo
+chestUnlocked = Baú destrancado: as bancadas podem usá-lo

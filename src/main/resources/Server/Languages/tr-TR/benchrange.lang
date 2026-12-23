@@ -3,3 +3,5 @@ current = Mevcut: {horizontal} blok (yükseklik: {vertical})
 next = Sonraki seviye: {horizontal} blok (yükseklik: {vertical})
 maxed = Maksimum menzile ulaşıldı
 upgrade = Yükselt
+chestLocked = Sandık kilitlendi: tezgâhlar onu kullanmayacak
+chestUnlocked = Sandık kilidi açıldı: tezgâhlar onu kullanabilir
