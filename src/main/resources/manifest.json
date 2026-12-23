@@ -1,0 +1,11 @@
+{
+  "Group": "${group}",
+  "Name": "${name}",
+  "Version": "${version}",
+  "Description": "${description}",
+  "Authors": [{ "Name": "eteck" }],
+  "Main": "${main}",
+  "ServerVersion": "~${serverVersion}",
+  "Dependencies": { "Hytale:Crafting": "*" },
+  "IncludesAssetPack": true
+}

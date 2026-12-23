@@ -1,0 +1,5 @@
+level = Menzil - seviye {level}/{max}
+current = Mevcut: {horizontal} blok (yükseklik: {vertical})
+next = Sonraki seviye: {horizontal} blok (yükseklik: {vertical})
+maxed = Maksimum menzile ulaşıldı
+upgrade = Yükselt

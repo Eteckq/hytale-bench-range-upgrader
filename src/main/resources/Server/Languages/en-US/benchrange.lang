@@ -1,0 +1,5 @@
+level = Range - level {level}/{max}
+current = Current: {horizontal} blocks (height: {vertical})
+next = Next level: {horizontal} blocks (height: {vertical})
+maxed = Maximum range reached
+upgrade = Upgrade

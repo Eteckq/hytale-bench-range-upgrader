@@ -1,0 +1,5 @@
+level = 范围 - 等级 {level}/{max}
+current = 当前：{horizontal} 格（高度：{vertical}）
+next = 下一级：{horizontal} 格（高度：{vertical}）
+maxed = 已达到最大范围
+upgrade = 升级

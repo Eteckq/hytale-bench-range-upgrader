@@ -1,0 +1,5 @@
+level = Alcance - nivel {level}/{max}
+current = Actual: {horizontal} bloques (altura: {vertical})
+next = Siguiente nivel: {horizontal} bloques (altura: {vertical})
+maxed = Alcance máximo alcanzado
+upgrade = Mejorar

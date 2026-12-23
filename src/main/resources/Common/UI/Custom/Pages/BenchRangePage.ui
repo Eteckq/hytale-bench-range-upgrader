@@ -1,0 +1,62 @@
+$C = "../Common.ui";
+
+$C.@PageOverlay {
+  LayoutMode: Middle;
+
+  $C.@RunicPanel {
+    #Header {
+      Label #Title {
+        Anchor: (Bottom: 16);
+        Style: $C.@RunicHeadlineStyle;
+      }
+
+      Label #State {
+        Style: $C.@RunicTitleStyle;
+      }
+    }
+
+    #Body {
+      Label #Current {
+        Anchor: (Bottom: 8);
+        Style: $C.@RunicBodyStyle;
+      }
+
+      Label #Next {
+        Anchor: (Bottom: 24);
+        Style: $C.@RunicBodyStyle;
+      }
+
+      Group #CostRow {
+        LayoutMode: Center;
+        Anchor: (Bottom: 24);
+
+        Group #CostList {
+          LayoutMode: Left;
+        }
+      }
+
+      Group {
+        LayoutMode: Center;
+        Anchor: (Bottom: 8);
+
+        $C.@TextButton #UpgradeButton {
+          @Anchor = (Width: 246, Right: 8);
+          Text: %benchrange.upgrade;
+        }
+
+        Button #PreviewButton {
+          Anchor: (Width: 44, Height: 44);
+          Style: $C.@SecondaryButtonStyle;
+          LayoutMode: CenterMiddle;
+
+          Group {
+            Anchor: (Width: 28, Height: 28);
+            Background: "BenchRange/Eye.png";
+          }
+        }
+      }
+    }
+  }
+}
+
+$C.@BackButton {}

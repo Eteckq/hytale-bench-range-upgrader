@@ -1,0 +1,5 @@
+level = Радіус - рівень {level}/{max}
+current = Зараз, у блоках: {horizontal} (висота: {vertical})
+next = Наступний рівень, у блоках: {horizontal} (висота: {vertical})
+maxed = Досягнуто максимального радіуса
+upgrade = Покращити
